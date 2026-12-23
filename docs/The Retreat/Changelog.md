@@ -7,23 +7,30 @@ sidebar_position: 1
 ## [World Link](https://vrchat.com/home/world/wrld_038479fd-f131-473b-a13c-5158f607b44e)
 
 # Changelog
-*Last Updated: 24 Jul 2026*
+*Last Updated: 22 Dec 2026*
 
-## 1.5.3
+## 1.15.0
+### Dec 22, 2026
+- **I FIXED THE DAMN WORLD MENU AFTER A YEAR**
+  - I wish it was fixed sooner, but I don't personally know any world devs, I do apologize ;;
+- New Retreat avatar - the **Meowvabeast**!
+- Fixed lighting errors on some static objects.
+
+## 1.14.0
 ### Jul 21, 2026
 - New creature! Its name is **Tee**!
   - credit to Tameflowers on Bsky for their little creature sculptures, stumbled upon it on their page and i wanted one really badly
   - SFX work and name by @zeraphredgaming 
   - Model by me!
 
-## 1.5.2
+## 1.13.0
 ### May 27, 2026
 - New creature! 
   - ...i dont know what this is. i saw it in a gif from a friend so i modeled it. im gonna see if i can come up with a name for it soon enough lmao
 - Updated group photos at spawn.
 - Fixed in-world menu raycast (hopefully).
 
-## 1.5.1
+## 1.12.0
 ### Mar 15, 2026
 - New eepy creature! The **A**!
   - I dunno, calling it just... *a*
@@ -31,7 +38,7 @@ sidebar_position: 1
 - FIxed a bug where the world panel was only accessible with the controller behind the canvas.
 - Performance improvements.
 
-## 1.5
+## 1.11.0
 ### Jan 23, 2026
 - Upgraded Marker Pro to v4.0
   - Reduced pen count from 30 to 5
@@ -40,19 +47,19 @@ sidebar_position: 1
 - *Actually* removed player pickup this time. 
 -#   - Cuddling is now more reliable than ever without sending your friends to the moon.
 
-## 1.4.7
+## 1.10.0
 ### Jan 14, 2026
 - Added a new Yem to the world (Design by @zestyvrc)
 - Added headphones to all creatures that did not previously have them.
 
-## 1.4.6
+## 1.9.0
 ### Jan 13, 2026
 - New Retreat avatar!
   - **Nardoragon 3.1** (by @._.starglitch.3.).
 - Added **Crabdge** to assorted pickups. :CRAB_IS_DANCE: 
 - Deprecated player pickup.
 
-## 1.4.5
+## 1.8.0
 ### Nov 23, 2025
 - New Retreat avatars!
   - **Rosune** (by @._.starglitch.3.), **Vulper**, **Pupper**.
@@ -61,7 +68,7 @@ sidebar_position: 1
 ### Known Bugs
 - Player pickup. I might deprecate this feature entirely if I can't figure this out by Dec 1
 
-## 1.4
+## 1.7.0
 ### Oct 26, 2025
 - Updated Worlds SDK to `3.9.1-beta.1`.
 - Migrated all pickups to use PhysBones (finally!)
@@ -73,13 +80,13 @@ sidebar_position: 1
 - AudioLink is still deprecated to `1.4.0` due to Unity compilation errors.
 - Player Pickup toggle is **still** broken.
 
-## 1.3.5
+## 1.6.0
 ### Sep 28, 2025
 - Added new Retreat avatar: **Rosune**.
 
 Known bugs are still present and will be addressed when possible.
 
-## 1.3.2
+## 1.5.0
 ### Sep 9, 2025
 - Added new Retreat avatars: **Dragonet, Winterpaw Fem/Masc**.
 - Alphabetized avatar list. 
@@ -90,7 +97,7 @@ HUGE thanks to the @Beta Tester team for working so hard on these! Love you guys
 ### Known Bugs:
 - Pickup audio is local only.
 
-## 1.3
+## 1.4.0
 ### Sep 5, 2025
 - **Avatar Menu Overhaul**
   - New UI buttons for the avatars! (they're quite clicky)
@@ -111,7 +118,7 @@ HUGE thanks to the @Beta Tester team for working so hard on these! Love you guys
 - Deprecated avatar room poster.
   - Prepping to vacate the room, made a disclaimer.
 
-## 1.2.5
+## 1.3.0
 ### Aug 3, 2025
 - Altered sounds for Wa and Spudge.
 - Added disclaimer at spawn for spawning the menu.
@@ -126,20 +133,20 @@ HUGE thanks to the @Beta Tester team for working so hard on these! Love you guys
 - When joining, players get redirected to the default home world.
 - Avatar pedestals appear reversed.
 
-## 1.2
+## 1.2.0
 ### Jul 19, 2025
 - Added 2 new creatures - **Wa** and **Spudge**! 
   - If you have arachnophobia, Budge and Spudge can both be deactivated with the existing Budge toggle.
 - Added **Retreat Thingy** to public avatar pedestals.
 - Optimized image textures.
 
-## 1.1
+## 1.1.0
 ### Feb 23, 2025
 - Added a beta build of **LowPingy** to the FT avatar pedestals.
   - This avatar will change over time! Use at your own discretion.
 - Updated OpenFlight prefab to v1.7.9.
 
-## 1.0
+## 1.0.0
 ### Dec 30, 2024
 The world has officially been renamed to **The Retreat**! This is a home for all, not just myself. Thank you all for your continuous support! It means the world to me.
 
@@ -158,14 +165,14 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - Z-Fighting present in western cave.
 - Audio zones may vary in volume (too loud/quiet).
 
-## 0.5.6
+## 0.12.0
 ### Oct 26, 2024
 - Added **Star Wands**!
   - Cast out star particles, move them around, and launch gentle bursts of stellar energy!
 - Removed extra GameObjects that were not supposed to exist
 - Nudged floating fairy lights outside
 
-## 0.5.5
+## 0.11.0
 ### Oct 9, 2024
 - Added Spire with crystal ball in spawn
   - Added initial sculpt of roots from the spire, going down stairs
@@ -175,7 +182,7 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - Added fairy lights to upper ceiling at spawn
 - Updated on Android/Quest, iOS added on 10 Oct.
 
-## 0.5.4.1
+## 0.10.0
 ### Oct 1, 2024
 - Fixed Skeeball volume (still heard from spawn, but *much* quieter)
 - Integrated teleports with tablet system (thank you for your votes!)
@@ -183,7 +190,7 @@ The world has officially been renamed to **The Retreat**! This is a home for all
   - This is currently **unable to be disabled**. This will be fixed in a later update.
 - Integrated music and pens toggle with tablet system
 
-## 0.5.4
+## 0.9.0
 ### Sep 25, 2024
 - Fixed avatar pedestals (again)
 - Added two names to the paw pedestal
@@ -197,7 +204,7 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - Made the Yems louder (confidence boost!)
 - Fixed iOS build (it looks great!)
 
-## 0.5.3
+## 0.8.0
 ### Sep 11, 2024
 - Reshaped tree to be easier to climb
 - Fixed stairs! (mostly)
@@ -206,19 +213,19 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - Added iOS build
 	- This is very buggy. May not be as maintained as PC/Android, apologies!
 
-## 0.5.2
+## 0.7.1
 ### Aug 31, 2024
 - Fixed avatar pedestals
 - Renamed a Yem pickup (requested by @aurelianborealis)
 - Attempted better spatialization of Yem honks (let me know if you can hear them better!)
 
-## 0.5.1.1
+## 0.7.0
 ### Aug 22, 2024
 - Added Tree
 - Removed Pedestal
 - Removed pedestal bench
 
-## 0.5.1
+## 0.6.0
 ### Apr 19, 2024
 - Added **Granola the Frog**!
 - Varied height of outside ground
@@ -228,7 +235,7 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 
 # Older Versions
 
-## 0.5
+## 0.5.0
 ### Dec 4, 2023 - Apr 18, 2024
 - Added FT avatars
 	- Chimera HUE, BZ Protogen, Novabeast, Kirin, Wickerbeast, Bapperbeast
@@ -249,7 +256,7 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - Pedestal logic rewrite
 	- Is local only for time being
 
-## 0.4
+## 0.4.0
 ### Nov 6 - 21, 2023
 - Quest lighting rebake
 - Heart crystal continuous rotation
@@ -270,7 +277,7 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - OpenFlight integration
 	- Lite build, will upgrade if there's demand
 
-## 0.3
+## 0.3.0
 ### Nov 3, 2023
 - Tunnel network
 - Cave locations
@@ -281,21 +288,21 @@ The world has officially been renamed to **The Retreat**! This is a home for all
 - Oasis introduction
 	- Added swimming Yems
 
-## 0.2
+## 0.2.0
 ### Nov 2, 2023
 - Added mirror toggle
 - Paw scripting on pedestal
 - Quest compatibility
 - Music + SFX
 
-## 0.1
+## 0.1.0
 ### Nov 1, 2023
 - Added pedestal
 - Introduced lighting
 - Improved shaderwork
 - Added bench for pedestal (basic)
 
-## 0.0
+## 0.0.1
 ### Oct 2 - 30, 2023
 - Initial Sculpt
 - Added buiding mesh
