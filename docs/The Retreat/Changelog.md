@@ -17,7 +17,7 @@ sidebar_position: 1
   - Hid setup UI (was redundant).
 - Adjusted placement of billiards table.
 - Cleaned out deprecated Avatar room.
-  - Looking for suggestions of what to put in its place! So far, another hangout area seems to be the move, maybe moving the TV over to it and making a lounge with couches? Might theme it to be rainforesty. <3
+  - Looking for suggestions of what to put in its place! So far, another hangout area seems to be the move, maybe moving the TV over to it and making a lounge with couches? Might theme it to be rainforesty.
 - Fixed a Poiyomi 10 regression where materials on Quest appeared invisible. **This is untested!**
   - Thank you **ThePuffIsIn** and their Questie team for catching this!
 
@@ -38,7 +38,7 @@ sidebar_position: 1
 - Added **Chess**!
   - 2 fully-functional chessboards. Complete with a CPU opponent, PGN import/export, and premoves! Should be VR and Desktop ready.
 - Added **UdonChips** framework.
-  - This will be for a couple slot machines in the works, un-AI'ing them. Gotta let them bake in the oven a lil more! There's no function to these yet, and wont be functional until I'm done. <3
+  - This will be for a couple slot machines in the works, un-AI'ing them. Gotta let them bake in the oven a lil more! There's no function to these yet, and wont be functional until I'm done.
 - Optimizations!
 
 ## 1.15.0
