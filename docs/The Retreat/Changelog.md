@@ -17,7 +17,7 @@ sidebar_position: 1
   - Hid setup UI (was redundant).
 - Adjusted placement of billiards table.
 - Cleaned out deprecated Avatar room.
-  - Looking for suggestions of what to put in its place! So far, another hangout area seems to be the move, maybe moving the TV over to it and making a lounge with couches? Might theme it to be rainforesty. <3>
+  - Looking for suggestions of what to put in its place! So far, another hangout area seems to be the move, maybe moving the TV over to it and making a lounge with couches? Might theme it to be rainforesty. <3
 - Fixed a Poiyomi 10 regression where materials on Quest appeared invisible. **This is untested!**
   - Thank you **ThePuffIsIn** and their Questie team for catching this!
 
