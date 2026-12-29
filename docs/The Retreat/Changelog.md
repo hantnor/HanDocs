@@ -7,7 +7,39 @@ sidebar_position: 1
 ## [World Link](https://vrchat.com/home/world/wrld_038479fd-f131-473b-a13c-5158f607b44e)
 
 # Changelog
-*Last Updated: 22 Dec 2026*
+*Last Updated: 28 Dec 2026*
+
+## 1.17.1
+### Dec 28, 2026
+- Changed player pickup action to `Use` instead of `Grab` (index finger triggers will be a lot easier for Index users).
+- Changed avatar scaler to not need a full grip to activate.
+- Adjusted placement of Chessboards.
+  - Hid setup UI (was redundant).
+- Adjusted placement of billiards table.
+- Cleaned out deprecated Avatar room.
+  - Looking for suggestions of what to put in its place! So far, another hangout area seems to be the move, maybe moving the TV over to it and making a lounge with couches? Might theme it to be rainforesty. <3>
+- Fixed a Poiyomi 10 regression where materials on Quest appeared invisible. **This is untested!**
+  - Thank you **ThePuffIsIn** and their Questie team for catching this!
+
+## 1.17.0
+### Dec 26, 2026
+- **Dynamic Scaling System**!
+  - Pull and push two hands apart to scale! You can toggle this in the world menu.
+- **Player Pickup** (for real this time)!
+  - Also disablable in the world menu.
+- Increased audio falloff from 25 to 50 meters.
+- A couple more optimizations (why was the megaphone 140k polys)
+  - Thank you **ZeraPhredGaming** for spearheading this!
+
+## 1.16.0
+### Dec 25, 2026
+- Added** Rubik's Cubes**!
+  - Fully functional with auto-scramble and auto-solve functionality. 2 different color scheme variations. Works best in VR.
+- Added **Chess**!
+  - 2 fully-functional chessboards. Complete with a CPU opponent, PGN import/export, and premoves! Should be VR and Desktop ready.
+- Added **UdonChips** framework.
+  - This will be for a couple slot machines in the works, un-AI'ing them. Gotta let them bake in the oven a lil more! There's no function to these yet, and wont be functional until I'm done. <3
+- Optimizations!
 
 ## 1.15.0
 ### Dec 22, 2026
